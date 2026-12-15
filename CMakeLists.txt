@@ -11,6 +11,7 @@ set(CMAKE_CXX_VISIBILITY_PRESET hidden)
 project(DayAndNightSystem VERSION 1.0.0)
 
 file(GLOB_RECURSE SOURCES CONFIGURE_DEPENDS src/*.cpp)
+list(FILTER SOURCES EXCLUDE REGEX ".*arcticwoof\\.rated_layouts.*")
 
 add_library(${PROJECT_NAME} SHARED ${SOURCES})
 
